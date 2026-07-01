@@ -1,0 +1,33 @@
+@media(max-width:900px){
+.cards,
+.stats-container{
+    grid-template-columns:1fr 1fr;
+}
+
+.about,
+.contact{
+    flex-direction:column;
+}
+
+.hero-text h1{
+    font-size:40px;
+}
+}
+
+@media(max-width:600px){
+
+.cards,
+.stats-container{
+    grid-template-columns:1fr;
+}
+
+nav{
+    flex-direction:column;
+    gap:15px;
+}
+
+nav ul{
+    flex-direction:column;
+    text-align:center;
+}
+}
